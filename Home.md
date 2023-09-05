@@ -1,3 +1,5 @@
 # Welcome to my Ethical-Hacking-SEC-335 wiki!
 
-*  [SEC-335 Journals](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/SEC%E2%80%90335)
+## Class
+
+*  [Net-150 Journals](https://github.com/Berrym-tech/Journal/wiki/Network-Connectivity-Lab-1.1-(2-1-2021))
