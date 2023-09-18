@@ -33,4 +33,4 @@ Below is a link to all the code I used for my deliverables
 https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/tree/main/Week_2/Activity-2.1
 
 ## Part 2
-During this class activity, I did struggle a small amount with trying to find the correct fping 
+During this class activity, I did struggle a small amount with trying to find the correct bash commands for the correct output needed to create the correct Sweep.txt file. Outside of this I really enjoyed going through the lab and learning how to find different host IP's.
