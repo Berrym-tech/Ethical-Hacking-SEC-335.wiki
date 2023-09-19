@@ -1,5 +1,6 @@
 # Deliverables
 Deliverable 1:
+Here is a link to the code used to scan 10.0.5.0/24: https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/blob/main/Week_3/portscanner.sh 
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/eb7b277a-ef85-4a77-8432-1e89643889ef)
 
