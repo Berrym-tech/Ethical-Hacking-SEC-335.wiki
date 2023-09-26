@@ -23,5 +23,10 @@ Deliverable 5:
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/ccf3f847-f0f3-4f1c-a0e4-3ba416efee07)
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/704c00c8-cf4d-4d7a-a7a4-b54c556ee8e6)
 
+Deliverable 6:
 
 
+
+# Journal Content
+
+# Reflection
