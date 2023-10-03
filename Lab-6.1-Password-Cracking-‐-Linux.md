@@ -1,4 +1,27 @@
 # Deliverables
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/881ebbad-75db-40b8-b2ec-ead65ea1be0e)
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/01d14d19-118e-48f8-8d5c-13100b0e85ce)
+
+Deliverable 2:
+
+
+
 # Steps
+First we had to install the seclists package. I did this by running the command:
+* sudo apt install seclists
+
+Next I had to crack a password for pippin whose real name is peregrin as shown as below:
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/ef4c7f30-ebd4-40da-a1af-b60b695f651e)
+
+After I cracked this password, I used ssh to get into the computer. From here I got into root and then used the command
+
+* tail -n 3 /etc/passwd
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/fde4c50e-707d-44f3-bd5d-15d6cc492d6b)
+
+using this I got the last 3 login attempts. After this I ran another command to get the hashes for all of this:
+
+* tail -n 3 /etc/shadow
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/7612cc65-2b10-4c62-9d71-a51f1bd16626)
