@@ -19,9 +19,22 @@ Next I had to crack a password for pippin whose real name is peregrin as shown a
 After I cracked this password, I used ssh to get into the computer. From here I got into root and then used the command
 
 * tail -n 3 /etc/passwd
+
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/fde4c50e-707d-44f3-bd5d-15d6cc492d6b)
 
 using this I got the last 3 login attempts. After this I ran another command to get the hashes for all of this:
 
 * tail -n 3 /etc/shadow
+
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/7612cc65-2b10-4c62-9d71-a51f1bd16626)
+
+After this I looked around in the server by running the command
+* ls
+
+I found a file called hashes.txt so I used the command
+* cat hashes.txt
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/51aa3922-4238-419a-b9c5-fc2bc3a22478)
+
+from here I found the output of the hashes and did some research. I found out that the algorithm being used was SHA512 as well as Salt.
+
