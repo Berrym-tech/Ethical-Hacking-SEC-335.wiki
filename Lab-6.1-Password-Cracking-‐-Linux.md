@@ -18,7 +18,12 @@ from here I found the output of the hashes and did some research. I found out th
 
 Deliverable 3:
 
+![Capture](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/d0e1d318-fd7e-4950-9ac0-5d7ce44b91c1)
 
+The Salt in the encrypted line is $poPWvLT/CfA/sxS/$
+The Hashed Salt + Password is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fY6qlWwbmqekbL3g1vtPmlQ/
+
+Deliverable 4
 
 # Steps
 First we had to install the seclists package. I did this by running the command:
@@ -50,7 +55,7 @@ I found a file called hashes.txt so I used the command
 
 from here I found the output of the hashes and did some research. I found out that the algorithm being used was SHA512 as well as Salt. After this we had to find Galadriel's Shadow entry and decipher what the Salt was and what the Salt + Password was. The data is shown below:
 
-![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/24f0be69-d255-4785-bffb-5e00c9970c43)
+![Capture](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/d0e1d318-fd7e-4950-9ac0-5d7ce44b91c1)
 
 The Salt in the encrypted line is $poPWvLT/CfA/sxS/$
 The Hashed Salt + Password is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fY6qlWwbmqekbL3g1vtPmlQ/
