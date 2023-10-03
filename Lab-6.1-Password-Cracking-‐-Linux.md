@@ -6,6 +6,18 @@ Deliverable 1:
 
 Deliverable 2:
 
+After this I looked around in the server by running the command
+* ls
+
+I found a file called hashes.txt so I used the command
+* cat hashes.txt
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/51aa3922-4238-419a-b9c5-fc2bc3a22478)
+
+from here I found the output of the hashes and did some research. I found out that the algorithm being used was SHA512 as well as Salt.
+
+Deliverable 3:
+
 
 
 # Steps
