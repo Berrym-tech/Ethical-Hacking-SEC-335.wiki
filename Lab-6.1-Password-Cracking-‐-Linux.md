@@ -48,5 +48,10 @@ I found a file called hashes.txt so I used the command
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/51aa3922-4238-419a-b9c5-fc2bc3a22478)
 
-from here I found the output of the hashes and did some research. I found out that the algorithm being used was SHA512 as well as Salt.
+from here I found the output of the hashes and did some research. I found out that the algorithm being used was SHA512 as well as Salt. After this we had to find Galadriel's Shadow entry and decipher what the Salt was and what the Salt + Password was. The data is shown below:
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/24f0be69-d255-4785-bffb-5e00c9970c43)
+
+The Salt in the encrypted line is $poPWvLT/CfA/sxS/$
+The Hashed Salt + Password is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fY6qlWwbmqekbL3g1vtPmlQ/
 
