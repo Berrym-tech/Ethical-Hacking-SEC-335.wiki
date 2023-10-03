@@ -25,6 +25,8 @@ The Hashed Salt + Password is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS
 
 Deliverable 4
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/f87f79d7-65fd-4240-8b29-63deccc8dde6)
+
 # Steps
 First we had to install the seclists package. I did this by running the command:
 * sudo apt install seclists
@@ -60,3 +62,4 @@ from here I found the output of the hashes and did some research. I found out th
 The Salt in the encrypted line is $poPWvLT/CfA/sxS/$
 The Hashed Salt + Password is lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fY6qlWwbmqekbL3g1vtPmlQ/
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/8849555d-594b-4265-9861-203b2c66f03c)
