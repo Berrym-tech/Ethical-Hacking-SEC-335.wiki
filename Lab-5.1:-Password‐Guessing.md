@@ -26,7 +26,6 @@ Deliverable 5:
 Deliverable 6:
 
 
-
-# Journal Content
-
 # Reflection
+
+The only real trouble I ran into for this lab was figuring out the correct Hydra commands. I looked up how Hydra works and some commands that I can run using it and looked at the output. As for choosing what words to keep, I used my knowledge of Lord of the Rings as well as looked at what words were proper nouns.
