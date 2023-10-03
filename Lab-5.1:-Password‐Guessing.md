@@ -25,6 +25,7 @@ Deliverable 5:
 
 Deliverable 6:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/dfb35330-eda6-4d10-ad86-6956b0df4b7f)
 
 # Reflection
 
