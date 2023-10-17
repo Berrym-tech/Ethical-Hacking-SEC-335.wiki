@@ -50,3 +50,5 @@ This command create a connection between the 2 Vm's as shown as below:
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9341ac98-1c51-4740-be20-33ffc1b7dcbd)
 
 # Reflection
+
+Overall this was a difficult but enjoyable lab. The main parts that I struggled with were leveraging an uploaded webshell on pippin to run a similar command to connect back to a listener because for some reason I could not figure out the exact command to use at first. It took me a few trys to get a command that would connect me. From here the only other part I struggled with was the Python3 command because I am not to much of a fan of python and I am not good at python programming so it was a bit hard to find the exact command line I needed to connect to the Kali VM. 
