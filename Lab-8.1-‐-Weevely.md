@@ -39,5 +39,6 @@ Once this step has been completed we moved onto the last portion of the lab whic
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/90af48e6-6fa1-421b-a1db-b391e529a247)
 
+# Reflection
 
-
+I didn't have much trouble with this lab at all, the only parts that tripped me up were using a certain password during the initial weevely connection and then sorting the packets in wireshark. Overall this was a pretty good lab and we learned a lot about weevely and backdoors.
