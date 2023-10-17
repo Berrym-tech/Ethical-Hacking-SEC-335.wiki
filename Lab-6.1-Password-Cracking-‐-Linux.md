@@ -29,6 +29,11 @@ Deliverable 4
 
 Deliverable 5:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/7e96275a-d3c5-4a4c-a4e6-8d48defc3c66)
+
+Deliverable 6:
+
+
 
 # Steps
 First we had to install the seclists package. I did this by running the command:
