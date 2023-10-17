@@ -13,6 +13,7 @@ Deliverable 3:
 
 Deliverable 4:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9341ac98-1c51-4740-be20-33ffc1b7dcbd)
 
 # Steps
 To start off, we first had to create a connection between our Kali box and a sec335-rocky box at 10.0.17.200. We did this by logging into the rocky computer using our cyber.local credentials and looking at our kali IP and starting a listening port on our kali computer using the command:
