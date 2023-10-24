@@ -29,6 +29,9 @@ Deliverable 6:
 
 Deliverable 7:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/0b2d0a0f-b993-4ef1-bbbd-91a869b3450c)
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/70d5c46f-46d3-431b-9f5a-a55b5778f078)
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/5f13d7b6-bef0-48e6-8e23-3f579ed0ab52)
 
 # Steps
 To start this lab we need to enable and start Mysql. The commands to do this are:
