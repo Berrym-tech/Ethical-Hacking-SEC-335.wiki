@@ -1,17 +1,26 @@
 # Deliverables
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/834a8eb0-fb40-403e-aa6d-747c8ce31bd7)
+
 Deliverable 2:
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/13d91838-6afe-41d6-a3cd-0f774aeb3f14)
 
 Deliverable 3:
 
+
 Deliverable 4:
+
 
 Deliverable 5:
 
+
 Deliverable 6:
 
+
 Deliverable 7:
+
 
 # Steps
 To start this lab we need to enable and start Mysql. The commands to do this are:
@@ -54,5 +63,9 @@ Once the service has started, navigate to the loopback address in a web browser 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/0cc25c15-e9be-44cf-9b95-cb4c820544a8)
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/cf1e663a-94ed-471f-86b8-c4d54e0696ed)
 
+Next we need to modify the index.php file at ./week9/sqli-labs-php/Less-1/index.php. Once there you need to edit the file and add a //SEC335 portion in 2 parts. The portion you need to add is shown below:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/7263a543-4369-40ca-8aaf-c141d9d55ff1)
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9886cd12-6210-42b2-895e-61a2cff1d26e)
 
+After this is done start working on the Deliverables!
