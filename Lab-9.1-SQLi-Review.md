@@ -1,4 +1,8 @@
 # Deliverables
+Resources I used for Deliverables 1-6 are at:
+
+* https://dinohacks.blogspot.com/2019/09/audi-sqli-labs-lesson-1-walkthrough.html
+
 Deliverable 1:
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/834a8eb0-fb40-403e-aa6d-747c8ce31bd7)
@@ -9,15 +13,19 @@ Deliverable 2:
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/3cc8b54f-4fce-472c-bc86-07a0a38f7b95)
 
 Deliverable 4:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/49ad715d-9a93-4c97-beeb-c284c842313a)
 
 Deliverable 5:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/d7dd8a4d-8ec8-478a-a4b9-05ebd11f5016)
 
 Deliverable 6:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/a37c6d01-3087-49eb-b78d-88687f10731b)
 
 Deliverable 7:
 
