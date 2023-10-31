@@ -18,6 +18,7 @@ Deliverable 4:
 
 Deliverable 5:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/16165a5b-9658-4e5f-8389-cc2a63ab211e)
 
 Deliverable 6:
 
@@ -72,8 +73,23 @@ Now that this is done move on to finding a means to search for suid programs acr
 
 Now that this is done, login to 10.0.17.200 using your cyber.local credentials and then run the following commands:
 
-* 
+* find / -perm -4000 2>/dev/null | grep -P '/(?!.*/)b.*'
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9f604d41-94c1-4dc7-97fd-ab179d764d95)
+
+Once this is done go back to your original terminal and create a new file called test.txt and put it in the /etc/ directory. Once this is done give it the permissions of Write only (o+w).
+
+* sudo su
+* nano /etc/test.txt
+* chmod o+w /etc/test.txt
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/5a028a7f-7ce1-4c96-87ad-1e8a5843f2f3)
+
+From here you need to find this file using a command line.
+
+* find / -perm -o+w 2>/dev/null | grep 'etc' | grep 'test'
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/20614607-5e22-4f0a-86fd-4e129cf7d9e3)
 
 
 
