@@ -70,7 +70,9 @@ Now that this is done move on to finding a means to search for suid programs acr
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9ec2d468-879a-4b07-affc-ec6650d7a605)
 
-Now that this is done, 
+Now that this is done, login to 10.0.17.200 using your cyber.local credentials and then run the following commands:
+
+* 
 
 
 
