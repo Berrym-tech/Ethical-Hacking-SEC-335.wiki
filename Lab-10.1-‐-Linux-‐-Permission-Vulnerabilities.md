@@ -22,9 +22,11 @@ Deliverable 5:
 
 Deliverable 6:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/50ef6b1e-24d4-40a0-88e0-eeb5d9c037a0)
 
 Deliverable 7:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9ce060d5-1dbd-44ac-9599-8502538db887)
 
 # Steps
 
@@ -77,7 +79,7 @@ Now that this is done, login to 10.0.17.200 using your cyber.local credentials a
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9f604d41-94c1-4dc7-97fd-ab179d764d95)
 
-Once this is done go back to your original terminal and create a new file called test.txt and put it in the /etc/ directory. Once this is done give it the permissions of Write only (o+w).
+Once this is done go back to your original terminal and create a new file called test.txt and put it in the /etc/ directory. Once this is done give it the permissions of Others write (o+w).
 
 * sudo su
 * nano /etc/test.txt
@@ -91,10 +93,13 @@ From here you need to find this file using a command line.
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/20614607-5e22-4f0a-86fd-4e129cf7d9e3)
 
+Now the last thing we had to do was to get back into the rocky computer at 10.0.17.200 using your cyber.local credentials. Once in use the command line to find a World writable file that has been hidden.
 
+* find / -perm -o+w -type f 2>/dev/null | grep -P '/(?!.*/)s.*' | grep -v 'sys' | grep -v 'proc'
 
-
-
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/2188a411-f956-47a2-88a4-97d68fe86afd)
 
 
 # Reflection
+
+Overall not a bad lab, it did contain a lot of things I already knew but I did need to do some research to find certain things out. For example I had to look up how to add permissions to a file using the Chmod command.
