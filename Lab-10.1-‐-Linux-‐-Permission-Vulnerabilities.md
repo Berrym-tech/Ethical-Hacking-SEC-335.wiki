@@ -14,6 +14,7 @@ Deliverable 3:
 
 Deliverable 4:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/c25644cc-b6a9-4cb4-b3f7-0bf455c6deb0)
 
 Deliverable 5:
 
@@ -61,8 +62,15 @@ For this s has the numerical value of 4755. So the overall numerical value is 04
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/d8e39aa5-5f6c-4654-b656-4c95cd736393)
 
-Now that this is done move on to finding a means to search for suid programs across your kali system.
+Now that this is done move on to finding a means to search for suid programs across your kali system. To do this part you will need to up the permissions of the file. Use the following commands to complete this part
 
+* sudo su
+* chmod 4755 effective_users
+* find / -perm -4000 2>/dev/null
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/9ec2d468-879a-4b07-affc-ec6650d7a605)
+
+Now that this is done, 
 
 
 
