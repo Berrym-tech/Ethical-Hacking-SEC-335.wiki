@@ -2,6 +2,7 @@
 
 ### Week 1
 ### Week 2
+* [Week 2 Code](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/tree/main/Week_2)
 * [Activity-2.1 Host Discovery](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Activity-2.1-%E2%80%90-Host-Discovery)
 * [Lab 2.2 ‐ Port Scanning 2](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Lab-2.2-%E2%80%90-Port-Scanning-2)
 ### Week 3
