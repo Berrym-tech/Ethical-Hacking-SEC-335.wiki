@@ -6,6 +6,7 @@
 * [Activity-2.1 Host Discovery](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Activity-2.1-%E2%80%90-Host-Discovery)
 * [Lab 2.2 ‐ Port Scanning 2](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Lab-2.2-%E2%80%90-Port-Scanning-2)
 ### Week 3
+* [Week 3 Code](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/tree/main/Week_3)
 * [Class Activity 3.1 ‐ DNS Enumeration](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Class-Activity-3.1-%E2%80%90-DNS-Enumeration)
 ### Week 4
 * [Activity 4.1 ‐ Exploiting Cupcake](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/wiki/Activity-4.1-%E2%80%90-Exploiting-Cupcake)
