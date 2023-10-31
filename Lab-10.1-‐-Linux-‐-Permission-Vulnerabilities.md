@@ -10,6 +10,7 @@ The octal code/numerical value is 0421401401 = 17 for ./effective_users. The oct
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/26f0a003-87e3-42a1-a080-d470c5102fef)
 
 Deliverable 4:
 
@@ -53,7 +54,16 @@ Now that you know how to calculate the numerical value and know where to find it
 
 ![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/f6e38eb2-2faa-4199-b739-8659f33ea694)
 
-For this s has the numerical value of 4755. So the overall numerical value is 0424755401401 = 4771
+For this s has the numerical value of 4755. So the overall numerical value is 0424755401401 = 4771. After this is done you need to change the ownership of the effective_users file from champuser or your named user to root. the command to do this is below:
+
+* sudo -su
+* chown root:root effective_users (Name of program)
+
+![image](https://github.com/Berrym-tech/Ethical-Hacking-SEC-335/assets/71224774/d8e39aa5-5f6c-4654-b656-4c95cd736393)
+
+Now that this is done move on to finding a means to search for suid programs across your kali system.
+
+
 
 
 
